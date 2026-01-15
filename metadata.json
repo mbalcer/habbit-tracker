@@ -1,0 +1,5 @@
+{
+  "name": "English Habit Tracker",
+  "description": "A simple, mobile-first application to track daily English learning habits, visualize streaks, and monitor monthly progress.",
+  "requestFramePermissions": []
+}
